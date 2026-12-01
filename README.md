@@ -76,10 +76,9 @@ A personal resume/portfolio page built using HTML and CSS.
 
 <br/>
 
- 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
-
 
 <img src="https://streak-stats.demolab.com?user=LateshDev&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" alt="GitHub Streak"/>
 
@@ -91,7 +90,9 @@ A personal resume/portfolio page built using HTML and CSS.
 ## 📈 Contribution Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LateshDev&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph-cyan.vercel.app/graph?username=LateshDev&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&area=true" alt="Activity Graph"/>
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/0ea5e9/LateshDev" alt="LateshDev's GitHub Contribution Chart" width="100%" />
 </div>
 
 <br/>
